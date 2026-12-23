@@ -1,0 +1,9 @@
+{
+    "uuid": "7b9ae4cd-41d5-4310-bb6e-916667d68a0d",
+    "sensor_type": "Traffic Congestion Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "%",
+    "location": "Junction A1",
+    "data_name": "congestion_level",
+    "agent_name": "traffic_agent"
+}

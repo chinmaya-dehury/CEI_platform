@@ -1,12 +1,12 @@
 {
-  "agent_id": "79ee65c1-9f9d-4980-99d0-37748006b73c",
+  "agent_id": "4787ab4a-0b16-4fd1-95f7-605de114e096",
   "name": "humidity_agent",
   "value": "NA",
   "unit": "%",
   "average_humidity": "NA",
   "max_humidity": "NA",
   "min_humidity": "NA",
-  "last_updated": "2026-05-22T09:00:25.315957",
+  "last_updated": "2026-05-20T05:54:47.809784",
   "url": null,
   "status": "NA"
 }

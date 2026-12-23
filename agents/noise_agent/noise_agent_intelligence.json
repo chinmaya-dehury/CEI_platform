@@ -1,13 +1,13 @@
 {
-  "agent_id": "30f019dc-d8ff-45a5-a046-e914e150b5da",
+  "agent_id": "84ee45cd-9435-41d6-866a-d3f24ed2930c",
   "name": "noise_agent",
-  "value": "Moderate",
+  "value": "NA",
   "unit": "dB",
-  "average_noise": 68.63,
-  "max_noise": 68.63,
-  "min_noise": 68.63,
-  "data_point_count": 1,
-  "last_updated": "2026-05-21T16:28:38.646654",
+  "average_noise": "NA",
+  "max_noise": "NA",
+  "min_noise": "NA",
+  "data_point_count": "NA",
+  "last_updated": "2026-05-20T05:54:47.816701",
   "url": 5002,
-  "status": "Healthy"
+  "status": "NA"
 }

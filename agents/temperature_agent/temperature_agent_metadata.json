@@ -1,0 +1,9 @@
+{
+    "uuid": "8dca8284-903b-43e6-8645-5b0e3ec9e661",
+    "sensor_type": "Temperature Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "\u00b0C",
+    "location": "Zone E",
+    "data_name": "temperature",
+    "agent_name": "temperature_agent"
+}

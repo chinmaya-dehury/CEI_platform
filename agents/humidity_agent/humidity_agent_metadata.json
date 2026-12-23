@@ -1,0 +1,9 @@
+{
+    "uuid": "e3ab1eae-4d28-43e7-8e85-4c4b2f33e70f",
+    "sensor_type": "Humidity Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "%",
+    "location": "Zone D",
+    "data_name": "humidity",
+    "agent_name": "humidity_agent"
+}

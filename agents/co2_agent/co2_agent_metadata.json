@@ -1,0 +1,9 @@
+{
+    "uuid": "4da8231c-fc85-40b4-adc8-dec9fb43ebfb",
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
+}

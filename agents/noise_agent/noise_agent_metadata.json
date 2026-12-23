@@ -1,0 +1,9 @@
+{
+    "uuid": "c85631d3-b3e1-4363-822f-90391362803b",
+    "sensor_type": "Noise Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "dB",
+    "location": "Zone C",
+    "data_name": "noise_level",
+    "agent_name": "noise_agent"
+}

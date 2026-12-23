@@ -1,12 +1,12 @@
 {
-  "agent_id": "b48dbf56-29c2-4135-8a03-6d8ed12dabbb",
+  "agent_id": "44539a45-83ce-4fb9-8338-c20dda1ce807",
   "name": "traffic_agent",
   "value": "NA",
   "unit": "%",
   "average_vehicle_count": "NA",
   "max_vehicle_count": "NA",
   "min_vehicle_count": "NA",
-  "last_updated": "2026-05-21T09:57:21.339151",
+  "last_updated": "2026-05-20T05:54:47.831253",
   "url": 5000,
   "status": "NA"
 }

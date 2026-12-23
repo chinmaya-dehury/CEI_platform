@@ -1,12 +1,12 @@
 {
-  "agent_id": "fd4f5367-019f-461a-af20-58393672e0e4",
+  "agent_id": "519d0327-3787-4955-a15b-e988ab5a220c",
   "name": "co2_agent",
-  "value": "High",
+  "value": "NA",
   "unit": "ppm",
-  "average_co2_level": 420.81,
-  "max_co2_level": 511.46,
-  "min_co2_level": 330.17,
-  "last_updated": "2026-06-08T09:27:40.474596",
+  "average_co2_level": "NA",
+  "max_co2_level": "NA",
+  "min_co2_level": "NA",
+  "last_updated": "2026-05-20T05:54:47.801376",
   "url": 5001,
-  "status": "Healthy"
+  "status": "NA"
 }

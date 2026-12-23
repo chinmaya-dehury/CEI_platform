@@ -1,776 +1,45 @@
 [
   {
-    "timestamp": "2026-06-02T07:30:52.581778",
-    "co2_level": 821.44,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T07:32:07.021358",
-    "co2_level": 866.77,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T07:32:21.371859",
-    "co2_level": 322.77,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T07:32:43.158136",
-    "co2_level": 446.93,
+    "uuid": "6ec7deba-826a-4047-b547-85b7eeaf6e6c",
+    "timestamp": "2025-07-28T09:30:54.363953",
+    "co2_level": 469,
     "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-02T07:33:23.840871",
-    "co2_level": 380.09,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-08-16T07:14:30.209090",
+    "co2_level": 465.71,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-02T07:33:37.443455",
-    "co2_level": 488.04,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-08-16T07:23:23.785565",
+    "co2_level": 543.12,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-02T08:13:12.469338",
-    "co2_level": 367.72,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-08-16T07:32:55.297996",
+    "co2_level": 629.87,
+    "co2_status": "Low"
   },
   {
-    "timestamp": "2026-06-02T08:13:27.685873",
-    "co2_level": 716.81,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-08-16T07:40:37.345016",
+    "co2_level": 341.9,
+    "co2_status": "Low"
   },
   {
-    "timestamp": "2026-06-02T08:14:12.713408",
-    "co2_level": 526.13,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-08-16T07:40:42.712622",
+    "co2_level": 886.04,
+    "co2_status": "Moderate"
   },
   {
-    "timestamp": "2026-06-02T08:14:18.286921",
-    "co2_level": 708.33,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T15:51:49.198389",
-    "co2_level": 512.49,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T15:52:00.666171",
-    "co2_level": 445.57,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T15:54:14.613851",
-    "co2_level": 407.42,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T15:54:33.002321",
-    "co2_level": 435.0,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T16:09:43.473083",
-    "co2_level": 391.5,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-02T16:09:51.988403",
-    "co2_level": 391.53,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T03:49:56.800933",
-    "co2_level": 588.55,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T03:50:08.984335",
-    "co2_level": 602.94,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T04:35:32.936017",
-    "co2_level": 448.21,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T04:35:49.418326",
-    "co2_level": 460.89,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T04:37:36.728550",
-    "co2_level": 856.82,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T04:37:44.686511",
-    "co2_level": 828.7,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T04:58:33.758581",
-    "co2_level": 830.11,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T04:58:39.180083",
-    "co2_level": 531.97,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:02:28.112354",
-    "co2_level": 814.15,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:08:56.164902",
-    "co2_level": 554.23,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:09:52.453545",
-    "co2_level": 734.44,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:11:19.102764",
-    "co2_level": 556.42,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:17:49.560622",
-    "co2_level": 384.56,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:20:38.893445",
-    "co2_level": 496.86,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:24:40.859444",
-    "co2_level": 510.99,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:51:44.153981",
-    "co2_level": 795.13,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T05:52:14.889929",
-    "co2_level": 645.87,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T06:38:12.476224",
-    "co2_level": 428.21,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T06:38:24.547721",
-    "co2_level": 469.98,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T06:40:05.484407",
-    "co2_level": 499.04,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T06:40:11.498588",
-    "co2_level": 444.25,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:13:29.924822",
-    "co2_level": 861.44,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:13:35.504993",
-    "co2_level": 365.88,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:16:31.624702",
-    "co2_level": 643.3,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:22:52.323114",
-    "co2_level": 871.52,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:24:41.725702",
-    "co2_level": 892.57,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:24:58.558535",
-    "co2_level": 677.05,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:25:15.921339",
-    "co2_level": 649.78,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:37:02.839891",
-    "co2_level": 541.17,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:37:17.561379",
-    "co2_level": 634.96,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:38:53.436627",
-    "co2_level": 701.05,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:39:07.784173",
-    "co2_level": 731.31,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:40:22.998947",
-    "co2_level": 627.79,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:40:28.652234",
-    "co2_level": 596.09,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:46:20.235346",
-    "co2_level": 638.88,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:46:33.604065",
-    "co2_level": 803.85,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:48:12.618988",
-    "co2_level": 603.37,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:48:18.631936",
-    "co2_level": 615.91,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:56:42.941755",
-    "co2_level": 525.66,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T13:59:52.630620",
-    "co2_level": 688.31,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T14:01:03.843598",
-    "co2_level": 306.73,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T14:33:00.764404",
-    "co2_level": 628.0,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T14:33:06.436735",
-    "co2_level": 560.55,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T15:00:56.639048",
-    "co2_level": 496.56,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T15:02:08.315204",
-    "co2_level": 521.15,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T15:03:23.996620",
-    "co2_level": 315.48,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-03T15:04:29.854734",
-    "co2_level": 578.38,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T04:51:19.149019",
-    "co2_level": 724.44,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T04:51:32.134196",
-    "co2_level": 381.56,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T05:07:25.440452",
-    "co2_level": 548.13,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T05:07:31.881781",
-    "co2_level": 704.09,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T05:28:58.098924",
-    "co2_level": 621.12,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T05:29:11.561693",
-    "co2_level": 625.63,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T13:24:31.244205",
-    "co2_level": 466.1,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T13:24:49.297943",
-    "co2_level": 892.98,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T14:52:25.533971",
-    "co2_level": 366.08,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T14:52:44.057340",
-    "co2_level": 845.53,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T15:05:48.828052",
-    "co2_level": 640.35,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T15:17:54.178940",
-    "co2_level": 853.07,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-04T15:18:07.236833",
-    "co2_level": 506.24,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T03:53:06.585044",
-    "co2_level": 620.56,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T03:53:11.991891",
-    "co2_level": 786.16,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T10:38:57.720988",
-    "co2_level": 850.77,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T10:46:20.081335",
-    "co2_level": 837.03,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T11:15:54.660351",
-    "co2_level": 754.34,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T11:16:08.816764",
-    "co2_level": 619.08,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T11:24:02.503051",
-    "co2_level": 667.2,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-05T11:24:15.188052",
-    "co2_level": 402.73,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:07:35.186255",
-    "co2_level": 325.69,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:07:45.742020",
-    "co2_level": 860.24,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:14:46.800960",
-    "co2_level": 777.93,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:15:04.251689",
-    "co2_level": 784.73,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:19:15.259106",
-    "co2_level": 529.96,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:19:29.208447",
-    "co2_level": 326.24,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:21:16.260816",
-    "co2_level": 431.55,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T06:21:21.828395",
-    "co2_level": 597.82,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T07:17:33.597037",
-    "co2_level": 806.47,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T07:17:48.405867",
-    "co2_level": 884.62,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T08:06:26.287107",
-    "co2_level": 737.97,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T08:06:38.397907",
-    "co2_level": 810.19,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T08:07:15.248889",
-    "co2_level": 886.38,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T08:07:25.238412",
-    "co2_level": 532.14,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T12:44:40.242488",
-    "co2_level": 731.55,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T12:44:54.304484",
-    "co2_level": 322.17,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T12:46:01.821129",
-    "co2_level": 827.73,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T12:46:17.753164",
-    "co2_level": 643.55,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T13:17:10.263530",
-    "co2_level": 563.43,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T13:17:16.541581",
-    "co2_level": 670.59,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T13:51:55.960970",
-    "co2_level": 492.68,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T13:52:13.382162",
-    "co2_level": 323.74,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:29:42.232661",
-    "co2_level": 354.41,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:29:48.953521",
-    "co2_level": 786.4,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:40:05.263377",
-    "co2_level": 679.72,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:40:21.406750",
-    "co2_level": 642.1,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:52:18.749010",
-    "co2_level": 392.05,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:52:30.223500",
-    "co2_level": 614.14,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:55:13.634771",
-    "co2_level": 418.04,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:55:21.470650",
-    "co2_level": 872.44,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:59:23.303932",
-    "co2_level": 385.25,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T14:59:39.387459",
-    "co2_level": 443.59,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T15:14:05.085610",
-    "co2_level": 867.73,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T15:14:11.721990",
-    "co2_level": 395.58,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T15:28:58.631795",
-    "co2_level": 476.5,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-06T15:29:05.777594",
-    "co2_level": 799.12,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-07T07:42:44.042532",
-    "co2_level": 340.61,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-07T07:43:02.244147",
-    "co2_level": 507.66,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-07T07:43:51.957210",
-    "co2_level": 448.16,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-07T07:44:08.206037",
-    "co2_level": 851.83,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T03:54:54.637033",
-    "co2_level": 490.09,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T03:55:10.249700",
-    "co2_level": 604.48,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T03:56:04.823916",
-    "co2_level": 312.11,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T03:56:16.525659",
-    "co2_level": 692.74,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "uuid": "fd4f5367-019f-461a-af20-58393672e0e4",
-    "timestamp": "2026-06-08T03:56:41.619203",
-    "co2_level": 875.78,
+    "uuid": "705e3d5f-4cd7-4a84-a677-e8df11ae020b",
+    "timestamp": "2025-08-16T07:40:56.497662",
+    "co2_level": 543,
     "co2_status": "High",
     "sensor_type": "CO2 Sensor",
     "frequency": "Every 10 seconds",
@@ -780,9 +49,148 @@
     "agent_name": "co2_agent"
   },
   {
-    "uuid": "fd4f5367-019f-461a-af20-58393672e0e4",
-    "timestamp": "2026-06-08T03:56:42.670426",
-    "co2_level": 716.24,
+    "timestamp": "2025-08-16T07:47:04.852708",
+    "co2_level": 402.16,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-08-16T07:49:59.541165",
+    "co2_level": 370.18,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-08-16T07:50:04.852904",
+    "co2_level": 837.15,
+    "co2_status": "High"
+  },
+  {
+    "uuid": "b4e67bd6-bb93-4b6c-ad06-670b54d905cc",
+    "timestamp": "2025-08-16T07:51:03.139193",
+    "co2_level": 494,
+    "co2_status": "Moderate",
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
+  },
+  {
+    "timestamp": "2025-08-16T07:54:45.689029",
+    "co2_level": 330.19,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-16T07:54:51.094911",
+    "co2_level": 699.31,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-17T05:06:40.079611",
+    "co2_level": 386.97,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-08-17T05:06:45.476373",
+    "co2_level": 487.76,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-17T05:17:56.923471",
+    "co2_level": 672.54,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-17T05:18:02.276142",
+    "co2_level": 341.96,
+    "co2_status": "Moderate"
+  },
+  {
+    "uuid": "9f90daf3-7465-4fed-8fad-93367be45ce4",
+    "timestamp": "2025-08-17T05:18:53.566705",
+    "co2_level": 494,
+    "co2_status": "Moderate",
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
+  },
+  {
+    "timestamp": "2025-08-17T05:30:18.554093",
+    "co2_level": 671.35,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-08-17T05:36:38.951221",
+    "co2_level": 841.69,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-08-17T05:39:41.908730",
+    "co2_level": 710.68,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-17T05:39:47.283819",
+    "co2_level": 447.35,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-17T05:47:44.226926",
+    "co2_level": 779.09,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-08-17T05:47:49.549436",
+    "co2_level": 806.74,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-08-17T11:39:33.985738",
+    "co2_level": 527.07,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-08-17T11:39:44.590396",
+    "co2_level": 432.78,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-08-17T11:39:49.975097",
+    "co2_level": 587.36,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-08-17T11:55:25.393298",
+    "co2_level": 882.56,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-08-17T11:55:30.705529",
+    "co2_level": 754.08,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-08-17T12:07:15.312544",
+    "co2_level": 564.81,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-09-01T12:05:09.986225",
+    "co2_level": 795.06,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-09-01T12:05:15.238246",
+    "co2_level": 441.21,
+    "co2_status": "High"
+  },
+  {
+    "uuid": "726b315c-a29c-4d24-a4d2-4051ad9ff2b5",
+    "timestamp": "2025-09-01T12:08:12.617984",
+    "co2_level": 596,
     "co2_status": "High",
     "sensor_type": "CO2 Sensor",
     "frequency": "Every 10 seconds",
@@ -792,9 +200,29 @@
     "agent_name": "co2_agent"
   },
   {
-    "uuid": "fd4f5367-019f-461a-af20-58393672e0e4",
-    "timestamp": "2026-06-08T03:57:23.310863",
-    "co2_level": 576.15,
+    "timestamp": "2025-09-01T12:13:32.804834",
+    "co2_level": 824.96,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-09-01T12:13:38.063099",
+    "co2_level": 722.82,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-09-02T09:56:25.944377",
+    "co2_level": 734.21,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-09-02T09:56:31.304381",
+    "co2_level": 583.33,
+    "co2_status": "High"
+  },
+  {
+    "uuid": "28c68673-a42a-40d5-a1b1-5451cc040af8",
+    "timestamp": "2025-09-02T09:56:48.940767",
+    "co2_level": 585,
     "co2_status": "High",
     "sensor_type": "CO2 Sensor",
     "frequency": "Every 10 seconds",
@@ -804,417 +232,289 @@
     "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-08T04:22:16.062353",
-    "co2_level": 348.75,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-09-02T09:59:22.513656",
+    "co2_level": 410.02,
+    "co2_status": "Moderate"
   },
   {
-    "timestamp": "2026-06-08T04:22:22.144237",
-    "co2_level": 324.8,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-09-02T09:59:27.788314",
+    "co2_level": 407.56,
+    "co2_status": "Low"
   },
   {
-    "timestamp": "2026-06-08T04:29:58.165708",
-    "co2_level": 773.96,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-09-02T10:01:18.372511",
+    "co2_level": 727.47,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-08T04:30:04.059734",
-    "co2_level": 504.12,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-09-02T10:01:23.736872",
+    "co2_level": 410.5,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-08T05:03:16.874342",
-    "co2_level": 514.39,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T05:03:30.288289",
-    "co2_level": 683.92,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T08:52:50.411115",
-    "co2_level": 884.35,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T08:52:56.552054",
-    "co2_level": 413.9,
+    "uuid": "a3d4671c-a12a-4438-95c1-b705cc01baed",
+    "timestamp": "2025-09-02T10:04:04.341477",
+    "co2_level": 424,
     "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-08T09:27:16.186531",
-    "co2_level": 330.17,
+    "timestamp": "2025-09-02T10:23:38.455943",
+    "co2_level": 603.01,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-09-02T10:23:43.790987",
+    "co2_level": 744.55,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-09-02T17:06:02.265144",
+    "co2_level": 549.23,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-09-02T17:06:07.676209",
+    "co2_level": 300.15,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-09-03T04:51:27.781815",
+    "co2_level": 442.93,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-09-03T04:51:33.047419",
+    "co2_level": 784.14,
+    "co2_status": "Moderate"
+  },
+  {
+    "uuid": "80af4134-b64f-42be-bcc7-29ec08bd5f82",
+    "timestamp": "2025-09-03T04:52:17.431631",
+    "co2_level": 381,
     "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-08T09:27:32.563756",
-    "co2_level": 511.46,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T09:45:40.863105",
-    "co2_level": 675.33,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T09:46:31.764759",
-    "co2_level": 713.74,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T09:54:47.292313",
-    "co2_level": 551.18,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T09:55:01.489488",
-    "co2_level": 760.68,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T10:44:45.864197",
-    "co2_level": 349.24,
+    "uuid": "80af4134-b64f-42be-bcc7-29ec08bd5f82",
+    "timestamp": "2025-09-03T05:56:32.157353",
+    "co2_level": 363,
     "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-08T10:46:56.811197",
-    "co2_level": 858.44,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-09-03T12:01:12.836192",
+    "co2_level": 879.59,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-08T10:47:08.130381",
-    "co2_level": 836.29,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2025-09-03T12:01:18.159588",
+    "co2_level": 875.33,
+    "co2_status": "Moderate"
   },
   {
-    "timestamp": "2026-06-08T10:51:46.562509",
-    "co2_level": 359.29,
+    "uuid": "758eeb40-a2c4-4c9c-a01d-70277e54598c",
+    "timestamp": "2025-09-03T12:02:12.146291",
+    "co2_level": 395,
     "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-08T10:51:52.700836",
-    "co2_level": 347.93,
+    "timestamp": "2025-09-03T12:13:23.024068",
+    "co2_level": 488.99,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-09-03T12:13:28.435230",
+    "co2_level": 851.35,
+    "co2_status": "Moderate"
+  },
+  {
+    "uuid": "12f5c127-fbec-48a4-b9a1-44d05d65ce28",
+    "timestamp": "2025-09-03T12:13:31.987737",
+    "co2_level": 336,
     "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-08T11:25:47.283554",
-    "co2_level": 446.18,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-08T11:25:52.971656",
-    "co2_level": 328.15,
+    "uuid": "12f5c127-fbec-48a4-b9a1-44d05d65ce28",
+    "timestamp": "2025-09-03T12:14:56.894189",
+    "co2_level": 348,
     "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-09T04:28:16.508260",
-    "co2_level": 336.99,
+    "timestamp": "2025-12-22T15:13:12.127035",
+    "co2_level": 617.11,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-12-22T15:13:18.135873",
+    "co2_level": 722.73,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-12-22T17:22:57.961277",
+    "co2_level": 392.44,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-12-22T17:23:03.283405",
+    "co2_level": 653.91,
+    "co2_status": "High"
+  },
+  {
+    "uuid": "ad09d1dc-c356-497c-8aeb-53deef66edaf",
+    "timestamp": "2025-12-22T17:23:58.041392",
+    "co2_level": 580,
+    "co2_status": "High",
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
+  },
+  {
+    "timestamp": "2025-12-22T17:45:13.826335",
+    "co2_level": 449.61,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-12-22T17:45:19.556543",
+    "co2_level": 872.25,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-22T17:47:13.399673",
+    "co2_level": 422.95,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-22T17:47:19.060923",
+    "co2_level": 732.72,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-23T06:01:52.921818",
+    "co2_level": 333.86,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-12-23T06:01:58.198514",
+    "co2_level": 757.73,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-12-23T06:29:40.706807",
+    "co2_level": 405.82,
+    "co2_status": "Low"
+  },
+  {
+    "timestamp": "2025-12-23T06:29:46.010521",
+    "co2_level": 544.79,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-23T06:42:39.984322",
+    "co2_level": 409.68,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-12-23T06:42:45.235148",
+    "co2_level": 743.64,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-23T07:24:46.883002",
+    "co2_level": 576.83,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-23T07:24:52.130857",
+    "co2_level": 435.88,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2025-12-23T08:25:38.413233",
+    "co2_level": 533.74,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2025-12-23T08:25:43.647016",
+    "co2_level": 897.98,
+    "co2_status": "High"
+  },
+  {
+    "timestamp": "2026-05-18T04:40:34.900341",
+    "co2_level": 775.65,
+    "co2_status": "Moderate"
+  },
+  {
+    "timestamp": "2026-05-18T04:40:40.439459",
+    "co2_level": 860.31,
+    "co2_status": "Moderate"
+  },
+  {
+    "uuid": "b33f2df3-6220-423c-b03a-c53e7e6d1078",
+    "timestamp": "2026-05-18T05:00:16.030097",
+    "co2_level": 313,
     "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "sensor_type": "CO2 Sensor",
+    "frequency": "Every 10 seconds",
+    "unit": "ppm",
+    "location": "Zone B",
+    "data_name": "co2_level",
+    "agent_name": "co2_agent"
   },
   {
-    "timestamp": "2026-06-09T04:28:30.730300",
-    "co2_level": 849.74,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2026-05-20T05:40:33.509612",
+    "co2_level": 591.21,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-09T04:30:07.225121",
-    "co2_level": 370.56,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2026-05-20T05:40:38.680904",
+    "co2_level": 446.31,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-09T04:30:13.264169",
-    "co2_level": 861.48,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2026-05-21T04:12:31.290274",
+    "co2_level": 790.16,
+    "co2_status": "High"
   },
   {
-    "timestamp": "2026-06-09T04:40:21.661425",
-    "co2_level": 400.28,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T04:40:35.698151",
-    "co2_level": 626.26,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:08:11.309208",
-    "co2_level": 425.33,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:08:22.669571",
-    "co2_level": 560.26,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:21:58.289924",
-    "co2_level": 337.89,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:22:12.713461",
-    "co2_level": 741.46,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:32:46.853450",
-    "co2_level": 311.56,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:32:52.798408",
-    "co2_level": 890.47,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:58:45.628218",
-    "co2_level": 775.67,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T05:58:59.863772",
-    "co2_level": 757.26,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T08:53:15.991027",
-    "co2_level": 602.14,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T08:53:21.495079",
-    "co2_level": 773.94,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:03:26.806571",
-    "co2_level": 767.4,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:03:38.933910",
-    "co2_level": 842.7,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:42:57.047049",
-    "co2_level": 805.22,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:43:30.381303",
-    "co2_level": 370.24,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:45:10.672889",
-    "co2_level": 402.68,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:54:35.835088",
-    "co2_level": 552.46,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T09:54:47.779539",
-    "co2_level": 562.37,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:07:02.127992",
-    "co2_level": 571.6,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:07:15.906706",
-    "co2_level": 324.8,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:09:12.082163",
-    "co2_level": 630.13,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:09:23.034886",
-    "co2_level": 450.24,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:21:26.968544",
-    "co2_level": 838.91,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:26:40.815412",
-    "co2_level": 368.58,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-06-09T10:26:46.745695",
-    "co2_level": 855.24,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T00:32:20.333515",
-    "co2_level": 561.12,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T00:32:34.961266",
-    "co2_level": 898.47,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T15:25:16.800987",
-    "co2_level": 894.82,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T15:25:22.259163",
-    "co2_level": 639.92,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T15:55:09.409607",
-    "co2_level": 419.78,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T15:55:20.516894",
-    "co2_level": 423.58,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T15:58:55.402901",
-    "co2_level": 505.29,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-09T15:59:00.906201",
-    "co2_level": 461.68,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T01:05:33.114155",
-    "co2_level": 489.32,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T01:05:39.418448",
-    "co2_level": 812.97,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T01:32:09.463182",
-    "co2_level": 829.13,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T01:32:15.092519",
-    "co2_level": 304.21,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T15:11:46.276206",
-    "co2_level": 582.58,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T15:12:01.005822",
-    "co2_level": 746.43,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T15:21:15.828914",
-    "co2_level": 486.36,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-10T15:21:27.085810",
-    "co2_level": 469.58,
-    "co2_status": "Moderate",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-11T01:10:47.374737",
-    "co2_level": 698.49,
-    "co2_status": "High",
-    "data_source": "fallback_synthetic"
-  },
-  {
-    "timestamp": "2026-07-11T01:10:59.144673",
-    "co2_level": 325.33,
-    "co2_status": "Low",
-    "data_source": "fallback_synthetic"
+    "timestamp": "2026-05-21T04:12:36.509760",
+    "co2_level": 618.19,
+    "co2_status": "High"
   }
 ]
